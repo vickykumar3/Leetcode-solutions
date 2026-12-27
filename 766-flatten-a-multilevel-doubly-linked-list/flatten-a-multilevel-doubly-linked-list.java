@@ -23,7 +23,7 @@ class Solution {
             else {
                 Node temp = p.child;
                 while(temp.next != null) {
-                    temp = temp = temp.next;
+                    temp = temp.next;
                 }
 
             temp.next = p.next;
@@ -35,7 +35,7 @@ class Solution {
             }
         }
         return head;
-        
+
     
     }
 }
